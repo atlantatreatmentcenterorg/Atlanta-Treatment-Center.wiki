@@ -1,0 +1,3 @@
+Atlanta Treatment Center provides professional DUI evaluation services in Georgia, offering comprehensive assessments to meet court and legal requirements. Our experienced evaluators conduct thorough evaluations to determine the appropriate level of care and support needed. We are committed to helping individuals navigate the legal process with personalized and confidential services.
+For more information please visit:
+[https://atlantatreatmentcenter.org/dui-clinical-evaluation/](https://atlantatreatmentcenter.org/dui-clinical-evaluation/)
